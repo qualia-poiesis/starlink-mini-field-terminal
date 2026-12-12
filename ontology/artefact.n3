@@ -1,0 +1,16 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://qualia.poiesis.org/entities/starlink-mini-field-terminal> a poiesis:MadeWorldArtefact ;
+    dct:title "Compact Phased-Array Field Satellite Terminal" ;
+    ocs:epistemicClass "Empirical" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/starlink-mini-field-terminal#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/starlink-mini-field-terminal#socket-stocking-aref> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/starlink-mini-field-terminal#socket_entry_or_mount> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/starlink-mini-field-terminal#socket_provenance_plaque> ;
+    poiesis:curbMassKg "1.53"^^xsd:decimal ;
+    poiesis:groundContact "plinth_or_tyre_y_0" ;
+    poiesis:epochFrom 2013 ;
+    poiesis:epochTo 2026 .
