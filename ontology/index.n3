@@ -1,9 +1,18 @@
-@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix ocs: <https://webizen.au/ontology/ocs#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://qualia.poiesis.org/entities/starlink-mini-field-terminal> a poiesis:MadeWorldArtefact ;
-    dct:title "Compact Phased-Array Field Satellite Terminal" ;
-    ocs:epistemicClass "Empirical" ;
-    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/starlink-mini-field-terminal#socket-planting-aref> ;
-    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/starlink-mini-field-terminal#socket-stocking-aref> .
+<https://ns.civics.au/entities/portable-leo-field-terminal> a poiesis:EngineeredArtefactTwin ;
+    dct:title "Portable LEO Phased-Array Field Terminal" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:assetClass "comms_terminal" ;
+    qualia:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    qualia:stratumL0 "kickstand_base_ground_datum_m64" ;
+    qualia:stratumL1 "static_rigid_dish_kickstand_enclosure" ;
+    qualia:stratumL2 "wind_gust_overturn_and_rain_shedding" ;
+    qualia:stratumL3 "radome_polycarbonate_anodised_alloy_rubber" ;
+    qualia:stratumL4 "ip67_enclosure_and_thermal_dissipation" ;
+    qualia:stratumL5 "roof_mount_poe_and_dc_power_sockets" ;
+    qualia:stratumL6QuantumPhysics "ku_band_phased_array_and_bsdf_pbr" .

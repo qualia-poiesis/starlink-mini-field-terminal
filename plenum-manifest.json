@@ -1,8 +1,8 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://qualia.poiesis.org/entities/starlink-mini-field-terminal",
-  "slug": "starlink-mini-field-terminal",
+  "@id": "https://ns.civics.au/entities/portable-leo-field-terminal",
+  "slug": "portable-leo-field-terminal",
   "title": "Compact Phased-Array Field Satellite Terminal",
   "source_repo": "poiesis",
   "asset_class": "prop_structure",
@@ -30,7 +30,7 @@
     },
     "render_profiles": {
       "holo": {
-        "entry": "dist/starlink-mini-field-terminal-pbr.10d",
+        "entry": "dist/portable-leo-field-terminal-pbr.10d",
         "section": "HOLO:0x0306",
         "harmonic_order_max": 12
       },
@@ -81,7 +81,7 @@
       "not_applicable_reason": null,
       "shadow_proxy": "dist/lods/lod2.10d",
       "sdf_gi_volume": {
-        "entry": "dist/starlink-mini-field-terminal-pbr.10d",
+        "entry": "dist/portable-leo-field-terminal-pbr.10d",
         "section": "HOLO:0x0306"
       }
     }
@@ -96,7 +96,7 @@
     },
     "surface_materials": [
       {
-        "tag": "ecopunk:Mat_prop_structure",
+        "tag": "civics:Mat_prop_structure",
         "traction": 0.7
       }
     ],
@@ -112,11 +112,7 @@
     }
   },
   "kinematics_animation": {
-    "rig": {
-      "section": "SKL2",
-      "joint_count": 3,
-      "root_joint_index": 0
-    },
+    "rig": null,
     "ik_targets": [],
     "secondary_motion": {
       "spring_chains": [],
@@ -137,7 +133,7 @@
         }
       }
     },
-    "not_applicable_reason": null
+    "not_applicable_reason": "Static rigid asset; SKL1/SKL2 stripped in W5-Poi-3."
   },
   "interactions_affordances": {
     "trigger_volumes": [
@@ -176,14 +172,14 @@
       "cues": [
         {
           "id": "cue.primary",
-          "entry": "dist/starlink-mini-field-terminal-cue.qac",
+          "entry": "dist/portable-leo-field-terminal-cue.qac",
           "loudness_db_1m": 62.0
         }
       ]
     },
     "non_visual_stimuli": {
-      "emf_entry": "dist/starlink-mini-field-terminal-field.emf",
-      "m64_entry": "dist/starlink-mini-field-terminal-material.m64"
+      "emf_entry": "dist/portable-leo-field-terminal-field.emf",
+      "m64_entry": "dist/portable-leo-field-terminal-material.m64"
     }
   },
   "persistence_provenance": {

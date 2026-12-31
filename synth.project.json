@@ -1,10 +1,10 @@
 {
   "schema": "synth.project/v2",
-  "name": "starlink-mini-field-terminal",
+  "name": "portable-leo-field-terminal",
   "domain": "made_world",
   "work_packet": "COTTER-EQUIP-V2",
-  "entity_iri": "https://qualia.poiesis.org/entities/starlink-mini-field-terminal",
-  "entry_source": "source/starlink-mini-field-terminal.vibe",
+  "entity_iri": "https://ns.civics.au/entities/portable-leo-field-terminal",
+  "entry_source": "source/portable-leo-field-terminal.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",
   "license": "CC-BY-NC-ND-4.0"

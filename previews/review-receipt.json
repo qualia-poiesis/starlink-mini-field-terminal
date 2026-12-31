@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 28800,
-    "path": "\\\\?\\C:\\github\\poiesis\\starlink-mini-field-terminal\\dist\\starlink-mini-field-terminal.10d",
+    "path": "\\/?/<workspace>/poiesis/portable-leo-field-terminal/dist/portable-leo-field-terminal.10d",
     "sha256": "74a3d226ab9d913763f78f22710653d86bcb365f4c60e29efc0b02f8d7bea9bd"
   },
   "textures": {

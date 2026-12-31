@@ -36,31 +36,31 @@ let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
 let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     mesh: frame_mesh, source_10d: unwrapped.container_10d, tangents: mikkt.tangents, bsdf_graph: bsdf.bsdf_json,
     colour_map: surface_pbr_set.colour, normal_map: surface_pbr_set.normal, orm_map: surface_pbr_set.orm,
-    albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal", topology: true, spatial_index: true
+    albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/entities/portable-leo-field-terminal", topology: true, spatial_index: true
 });
 let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
     source: pbr_base,
     joints: [
-        {iri:"https://qualia.poiesis.org/entities/starlink-mini-field-terminal#mount_adapter_base",swing_twist_rad:[0.10000,0.10000,-3.14000,3.14000],solver_regime:0,bone_length_m:0.18000,segment_mass_kg:0.43000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://qualia.poiesis.org/entities/starlink-mini-field-terminal#kickstand_elevation_hinge",parent:0,swing_twist_rad:[0.95000,0.05000,-0.15000,1.25000],solver_regime:1,bone_length_m:0.26000,segment_mass_kg:0.30000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://qualia.poiesis.org/entities/starlink-mini-field-terminal#phased_array_radome",parent:1,swing_twist_rad:[0.15000,0.15000,-0.35000,0.35000],solver_regime:1,bone_length_m:0.30000,segment_mass_kg:0.80000,epistemic_tier:1,confidence_q8:242}
+        {iri:"https://ns.civics.au/entities/portable-leo-field-terminal#mount_adapter_base",swing_twist_rad:[0.10000,0.10000,-3.14000,3.14000],solver_regime:0,bone_length_m:0.18000,segment_mass_kg:0.43000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/entities/portable-leo-field-terminal#kickstand_elevation_hinge",parent:0,swing_twist_rad:[0.95000,0.05000,-0.15000,1.25000],solver_regime:1,bone_length_m:0.26000,segment_mass_kg:0.30000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/entities/portable-leo-field-terminal#phased_array_radome",parent:1,swing_twist_rad:[0.15000,0.15000,-0.35000,0.35000],solver_regime:1,bone_length_m:0.30000,segment_mass_kg:0.80000,epistemic_tier:1,confidence_q8:242}
     ]
 });
 let rig_binds = [
-        {iri:"https://qualia.poiesis.org/entities/starlink-mini-field-terminal#mount_adapter_base",world_position_m:[0.0,0.000,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://qualia.poiesis.org/entities/starlink-mini-field-terminal#kickstand_elevation_hinge",world_position_m:[0.0,0.314,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://qualia.poiesis.org/entities/starlink-mini-field-terminal#phased_array_radome",world_position_m:[0.0,0.628,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]}
+        {iri:"https://ns.civics.au/entities/portable-leo-field-terminal#mount_adapter_base",world_position_m:[0.0,0.000,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/entities/portable-leo-field-terminal#kickstand_elevation_hinge",world_position_m:[0.0,0.314,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/entities/portable-leo-field-terminal#phased_array_radome",world_position_m:[0.0,0.628,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]}
 ];
 let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 1.20, actor_group_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal#mount_adapter_base", context_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal"
+    falloff_m: 1.20, actor_group_iri: "https://ns.civics.au/entities/portable-leo-field-terminal#mount_adapter_base", context_iri: "https://ns.civics.au/entities/portable-leo-field-terminal"
 });
 let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 1.20, actor_group_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal#mount_adapter_base", context_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal",
+    falloff_m: 1.20, actor_group_iri: "https://ns.civics.au/entities/portable-leo-field-terminal#mount_adapter_base", context_iri: "https://ns.civics.au/entities/portable-leo-field-terminal",
     morph_targets: [
-        { iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal#morph_primary_flex", deltas: [{ vertex: 0, position_m: [0.0, 0.008, 0.0] }, { vertex: 1, position_m: [0.0, 0.005, 0.003] }] },
-        { iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal#morph_secondary_settle", deltas: [{ vertex: 2, position_m: [0.0, -0.006, 0.0] }, { vertex: 3, position_m: [0.003, -0.004, 0.0] }] }
+        { iri: "https://ns.civics.au/entities/portable-leo-field-terminal#morph_primary_flex", deltas: [{ vertex: 0, position_m: [0.0, 0.008, 0.0] }, { vertex: 1, position_m: [0.0, 0.005, 0.003] }] },
+        { iri: "https://ns.civics.au/entities/portable-leo-field-terminal#morph_secondary_settle", deltas: [{ vertex: 2, position_m: [0.0, -0.006, 0.0] }, { vertex: 3, position_m: [0.003, -0.004, 0.0] }] }
     ]
 });
 let pheno_a = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
@@ -73,7 +73,7 @@ let pheno_b = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
 });
 let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
     source: skl2.container_10d,
-    taxon_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal",
+    taxon_iri: "https://ns.civics.au/entities/portable-leo-field-terminal",
     envelope: {
         length_m: [0.119, 0.555],
         width_m: [0.141, 0.659],
@@ -88,8 +88,8 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
     ],
     mode_count: 2,
     affordances: [
-        {action_iri:"https://qualia.poiesis.org/entities/starlink-mini-field-terminal#act_align_satellite_boresight",anchor_joint_iri:"https://qualia.poiesis.org/entities/starlink-mini-field-terminal#mount_adapter_base",capability_iri:"https://qualia.poiesis.org/ontology#ArtefactAffordance",topic_iri:"https://qualia.poiesis.org/topic/leo_ephemeris_link",category:"physical"},
-        {action_iri:"https://qualia.poiesis.org/entities/starlink-mini-field-terminal#act_dock_camper_roof_socket",anchor_joint_iri:"https://qualia.poiesis.org/entities/starlink-mini-field-terminal#mount_adapter_base",capability_iri:"https://qualia.poiesis.org/ontology#ArtefactAffordance",topic_iri:"https://qualia.poiesis.org/topic/field_comms_uplink",category:"physical"}
+        {action_iri:"https://ns.civics.au/entities/portable-leo-field-terminal#act_align_satellite_boresight",anchor_joint_iri:"https://ns.civics.au/entities/portable-leo-field-terminal#mount_adapter_base",capability_iri:"https://ns.civics.au/poiesis/ontology#ArtefactAffordance",topic_iri:"https://ns.civics.au/topic/leo_ephemeris_link",category:"physical"},
+        {action_iri:"https://ns.civics.au/entities/portable-leo-field-terminal#act_dock_camper_roof_socket",anchor_joint_iri:"https://ns.civics.au/entities/portable-leo-field-terminal#mount_adapter_base",capability_iri:"https://ns.civics.au/poiesis/ontology#ArtefactAffordance",topic_iri:"https://ns.civics.au/topic/field_comms_uplink",category:"physical"}
     ],
     developmental_keyframes: [
         { age_days: 0.0, stage: 1, crown_scale: 0.98, trunk_scale: 0.98, lai_multiplier: 0.96 },
@@ -98,10 +98,10 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
 });
 let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
     source: base_skin.mesh,
-    geometry_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal#gtop",
+    geometry_iri: "https://ns.civics.au/entities/portable-leo-field-terminal#gtop",
     metric_regime: "Euclidean",
     graphs: [{
-        graph_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal#poiesis_planting_and_stocking_sockets",
+        graph_iri: "https://ns.civics.au/entities/portable-leo-field-terminal#poiesis_planting_and_stocking_sockets",
         role: "SemanticOverlay",
         morphology: "DirectedMultigraph",
         anchors: [
@@ -143,10 +143,10 @@ let motor_fti = capability.invoke("hypermedia.kinetics.interpolate_motor_fti", {
 });
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 960, max_error: 0.04 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 320, max_error: 0.09 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal#lod1", topology: true, spatial_index: true });
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal#lod2", topology: true, spatial_index: true });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/entities/portable-leo-field-terminal#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/entities/portable-leo-field-terminal#lod2", topology: true, spatial_index: true });
 let impostor_src = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
-    mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://qualia.poiesis.org/entities/starlink-mini-field-terminal#impostor-src", topology: true, spatial_index: false
+    mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://ns.civics.au/entities/portable-leo-field-terminal#impostor-src", topology: true, spatial_index: false
 });
 let impostor = capability.invoke("hypermedia.manifold.build_cluster_dag_and_impostor", {
     source_10d: impostor_src, bake_octahedral_impostor: true, impostor_grid: 4, impostor_view_resolution: 16
@@ -162,7 +162,7 @@ let field_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
     origin: [-3.0, 0.0, -3.0], voxel_size: 1.5, grid_dims: [4, 3, 4], epoch_s: 1732060800.0,
     sources: [{ position: [0.0, 0.500, 0.0], e_amplitude: [4.2, 3.6, 2.8], wavelength_nm: 555.0, phase: 0.0, stokes: [0.12, 0.0, 0.0] }],
     dipoles: [{ position: [0.0, 0.300, 0.0], dipole_moment: [0.01, 0.03, 0.01], carrier_hz: 7.83, potential_v: 12.0, label: "ambient_field_coupling" }],
-    constitutive: { epsilon_r: 3.4, mu_r: 1.0, conductivity_s_per_m: 0.012, model: "made_world_embodiment_shell", label: "starlink-mini-field-terminal emf" }
+    constitutive: { epsilon_r: 3.4, mu_r: 1.0, conductivity_s_per_m: 0.012, model: "made_world_embodiment_shell", label: "portable-leo-field-terminal emf" }
 });
 let spectral_slice = capability.invoke("hypermedia.electromagnetics.render_spectral_slice", { emf: field_emf, axis: "z", slice_index: 1, width: 128, height: 128, exposure: 1.25 });
 let spectral_slice_png = capability.invoke("hypermedia.radiance.encode_rgba_png", { image: spectral_slice });
@@ -177,7 +177,7 @@ let mixed_cue = capability.invoke("hypermedia.acoustics.mix_tracks", {
     master_gain: 0.64
 });
 let cue_qac = capability.invoke("hypermedia.acoustics.encode_aac", {
-    audio: mixed_cue, bitrate: 64000, format: "qac", species_id: "starlink-mini-field-terminal", cue_profile: "acoustic_pcm_stft_hoa_modal_v1"
+    audio: mixed_cue, bitrate: 64000, format: "qac", species_id: "portable-leo-field-terminal", cue_profile: "acoustic_pcm_stft_hoa_modal_v1"
 });
 let vbc = capability.invoke("qualia.vibe.decompile_merge_and_legislate_cof", {
     op: "compile_vibe_bytecode",
@@ -186,16 +186,16 @@ let vbc = capability.invoke("qualia.vibe.decompile_merge_and_legislate_cof", {
 
 let _chain_used = [xpbd_state, nla_eval, kf_track, ik_chain, motor_fti, spectral_slice];
 let mut asset = { files: [
-    { key: "starlink-mini-field-terminal.10d", resource: assembly.container_10d },
-    { key: "starlink-mini-field-terminal-pbr.10d", resource: eont_10d.container_10d },
+    { key: "portable-leo-field-terminal.10d", resource: assembly.container_10d },
+    { key: "portable-leo-field-terminal-pbr.10d", resource: eont_10d.container_10d },
     { key: "lods/lod0.10d", resource: skinned.container_10d },
     { key: "lods/lod1.10d", resource: lod1_10d },
     { key: "lods/lod2.10d", resource: lod2_10d },
     { key: "lods/impostor.10d", resource: impostor.asset },
-    { key: "starlink-mini-field-terminal-gtop.q42", resource: gtop_res.gtop },
-    { key: "starlink-mini-field-terminal-material.m64", resource: continuum_m64 },
-    { key: "starlink-mini-field-terminal-field.emf", resource: field_emf },
-    { key: "starlink-mini-field-terminal-cue.qac", resource: cue_qac },
+    { key: "portable-leo-field-terminal-gtop.q42", resource: gtop_res.gtop },
+    { key: "portable-leo-field-terminal-material.m64", resource: continuum_m64 },
+    { key: "portable-leo-field-terminal-field.emf", resource: field_emf },
+    { key: "portable-leo-field-terminal-cue.qac", resource: cue_qac },
     { key: "actuation.vbc", resource: vbc },
     { key: "surface-albedo.png", resource: surface_pbr_set.colour },
     { key: "surface-normal.png", resource: surface_pbr_set.normal },

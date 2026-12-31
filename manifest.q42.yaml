@@ -1,38 +1,76 @@
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/starlink-mini-field-terminal"
-"@type": "HypermediaAssetManifest"
-name: "starlink-mini-field-terminal"
-slug: "starlink-mini-field-terminal"
-title: "Compact Phased-Array Field Satellite Terminal"
-domain: "made_world"
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entities/portable-leo-field-terminal
+'@type': poiesis:EngineeredArtefactTwin
+name: portable-leo-field-terminal
+slug: portable-leo-field-terminal
+title: Portable LEO Phased-Array Field Terminal
+domain: made_world
+asset_class: comms_terminal
 fiction: false
 export_ai_tools: true
-dcterms:title: "Compact Phased-Array Field Satellite Terminal"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Portable LEO Phased-Array Field Terminal
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "continuum_contact_ground_or_plinth_m64"
-  L1: "skl2_articulated_joint_tree"
-  L2: "soft_tissue_or_mechanism_mrp1"
-  L3: "material_chemistry_bsdf"
-  L4: "cellular_or_service_hygiene_layer"
-  L5: "ecological_or_civic_socket_graph"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+  L0: kickstand_base_ground_datum_m64
+  L1: static_rigid_dish_kickstand_enclosure
+  L2: wind_gust_overturn_and_rain_shedding
+  L3: radome_polycarbonate_anodised_alloy_rubber
+  L4: ip67_enclosure_and_thermal_dissipation
+  L5: roof_mount_poe_and_dc_power_sockets
+  L6_QuantumPhysics: ku_band_phased_array_and_bsdf_pbr
 artifacts:
-  hmc: "dist/starlink-mini-field-terminal.hmc"
-  primary_10d: "dist/starlink-mini-field-terminal-pbr.10d"
-  gtop_q42: "dist/starlink-mini-field-terminal-gtop.q42"
-  lore_q42: "dist/artefact.q42"
+  hmc: dist/portable-leo-field-terminal.hmc
+  primary_10d: dist/portable-leo-field-terminal-pbr.10d
+  lods:
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/portable-leo-field-terminal-film-h5.10d
+  - dist/derivatives/portable-leo-field-terminal-game-h4-slim.10d
+  - dist/derivatives/portable-leo-field-terminal-cartoon.10d
+  gtop_cborld: dist/portable-leo-field-terminal.gtop.cborld
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  custodianship_q42: dist/custodianship.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M1
 provenance:
-  was_derived_from: "urn:sha256:cfd410c57ce4f5b4122617bfcc3ef81790afb63ac6b24a7c85c515c6f1bff40f"
-  pre_upgrade_sha256: "cfd410c57ce4f5b4122617bfcc3ef81790afb63ac6b24a7c85c515c6f1bff40f"
+  was_derived_from: urn:sha256:cfd410c57ce4f5b4122617bfcc3ef81790afb63ac6b24a7c85c515c6f1bff40f
+  pre_upgrade_sha256: cfd410c57ce4f5b4122617bfcc3ef81790afb63ac6b24a7c85c515c6f1bff40f
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -0.1322
+  - 0.0
+  - -0.1569
+  aabb_max_m:
+  - 0.1322
+  - 0.7386
+  - 0.1569
+  coordinate_frame: right_handed_y_up_meters
