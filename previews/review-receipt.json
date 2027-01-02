@@ -4,7 +4,7 @@
     "bounds_max": [
       0.13224999606609344,
       0.7385600209236145,
-      0.1569100022315979
+      0.15919683873653412
     ],
     "bounds_min": [
       -0.13224999606609344,
@@ -12,16 +12,16 @@
       -0.1569100022315979
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 1.1922767162322998,
+    "camera_distance": 1.193479061126709,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
       0.36928001046180725,
-      0.0
+      0.0011434182524681091
     ],
     "colors": "canonical-SurfaceReading",
     "field_representation": "QuantizedMesh",
-    "holo_segment_count": 24,
+    "holo_segment_count": 22,
     "lighting": {
       "ambient_intensity": 0.44999998807907104,
       "clear_color": [
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 1.1922767162322998,
+    "requested_camera_distance": 1.193479061126709,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 764,
-    "vertex_count": 412,
+    "triangle_count": 2392,
+    "vertex_count": 1226,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 28800,
-    "path": "\\/?/<workspace>/poiesis/portable-leo-field-terminal/dist/portable-leo-field-terminal.10d",
-    "sha256": "74a3d226ab9d913763f78f22710653d86bcb365f4c60e29efc0b02f8d7bea9bd"
+    "bytes": 51136,
+    "path": "\\\\?\\C:\\github\\poiesis\\portable-leo-field-terminal\\dist\\portable-leo-field-terminal.10d",
+    "sha256": "b0172f086c6b617624071926af03fb4062ca617e785ccbbbebc5fc6cb902e167"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/portable-leo-field-terminal.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\portable-leo-field-terminal\\dist\\portable-leo-field-terminal.hmc",
+    "hmc_sha256": "ee5d006a724eea5dc7d0c8066b539099c0ced63a94c460a1396cf684fbca4877",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 139492,
-      "camera_distance_applied": 1.1922767162322998,
-      "camera_distance_requested": 1.1922767162322998,
+      "bytes": 674566,
+      "camera_distance_applied": 1.193479061126709,
+      "camera_distance_requested": 1.193479061126709,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
         0.36928001046180725,
-        0.0
+        0.0011434182524681091
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "6fba89e7163b1ff9306de03c3acf06b2257ee6bdfc3a7232c75094a8c528ed4e",
-      "width": 2048
+      "height": 768,
+      "sha256": "01c861821a5f9ed61448d8f71bad08d2244ccb0fa8eb84eae58f3cd8bab4a548",
+      "width": 768
     },
     {
-      "bytes": 146283,
-      "camera_distance_applied": 1.1922767162322998,
-      "camera_distance_requested": 1.1922767162322998,
+      "bytes": 677125,
+      "camera_distance_applied": 1.193479061126709,
+      "camera_distance_requested": 1.193479061126709,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
         0.36928001046180725,
-        0.0
+        0.0011434182524681091
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "f9894b49b512765ecc88575da6dddebdd6f0ee3f5008b28e84c42bf8990607f0",
-      "width": 2048
+      "height": 768,
+      "sha256": "4100e2e9626d9a7f3f2eaf3e43becf37aba739c1eb51f27f7182dad4c746b72f",
+      "width": 768
     },
     {
-      "bytes": 108370,
-      "camera_distance_applied": 1.1922767162322998,
-      "camera_distance_requested": 1.1922767162322998,
+      "bytes": 668894,
+      "camera_distance_applied": 1.193479061126709,
+      "camera_distance_requested": 1.193479061126709,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
         0.36928001046180725,
-        0.0
+        0.0011434182524681091
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "f00365d2cd88ef8a7172184b49a8641a755e810958abbcff55311ede2dce0210",
-      "width": 2048
+      "height": 768,
+      "sha256": "2a8125318f8ed579be7dac12667cf0690372204912df76f24a6585897b850b64",
+      "width": 768
     }
   ]
 }
