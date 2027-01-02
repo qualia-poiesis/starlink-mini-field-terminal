@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 51136,
-    "path": "\\\\?\\C:\\github\\poiesis\\portable-leo-field-terminal\\dist\\portable-leo-field-terminal.10d",
+    "path": "portable-leo-field-terminal/dist/portable-leo-field-terminal.10d",
     "sha256": "b0172f086c6b617624071926af03fb4062ca617e785ccbbbebc5fc6cb902e167"
   },
   "textures": {
     "asset_key": "outputs/portable-leo-field-terminal.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\portable-leo-field-terminal\\dist\\portable-leo-field-terminal.hmc",
+    "hmc_path": "portable-leo-field-terminal/dist/portable-leo-field-terminal.hmc",
     "hmc_sha256": "ee5d006a724eea5dc7d0c8066b539099c0ced63a94c460a1396cf684fbca4877",
     "requested": 0,
     "resident": 0
